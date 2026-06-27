@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>MyGuid | Stop Wandering Lost</title>
+    <!-- Tailwind CSS for Responsive Utility -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Link to external stylesheet -->
+    <link rel="stylesheet" href="instyle.css">
+</head>
+<body class="text-white antialiased overflow-x-hidden selection:bg-indigo-500 selection:text-white">
+
+    <!-- UNIVERSAL NAVIGATION -->
+    <nav id="main-nav" class="fixed top-0 z-50 w-full transition-all duration-300 px-4 md:px-8 h-16 md:h-24 flex items-center">
+        <div class="max-w-7xl mx-auto w-full flex items-center justify-between">
+            
+            <!-- LOGO LEFT SIDE -->
+            <a href="/" class="flex items-center gap-3 group">
+                <div class="logo-box w-10 h-10 bg-gradient-to-tr from-indigo-600 to-purple-600 rounded-xl flex items-center justify-center shadow-lg shadow-indigo-500/20 group-hover:rotate-6 transition-transform">
+                    <img src="https://placehold.co/40x40/6366f1/white?text=MG" alt="MyGuid logo" class="w-full h-full object-contain p-1.5">
+                </div>
+                <span class="text-xl md:text-2xl font-black tracking-tighter uppercase">MyGuid</span>
+            </a>
+
+            <!-- NAV LINKS & LOGIN/SIGNIN RIGHT SIDE -->
+            <div class="hidden md:flex items-center gap-8 font-bold text-sm">
+                <a href="#journey" class="text-slate-400 hover:text-white transition-colors">Journey</a>
+                <a href="#nepal" class="text-slate-400 hover:text-white transition-colors">Nepal</a>
+                <span class="h-4 w-px bg-slate-800"></span>
+                <a href="/login" class="text-slate-300 hover:text-white transition-colors px-3 py-2">Log In</a>
+                <a href="/signup" class="bg-indigo-600 text-white px-6 py-2.5 rounded-full hover:bg-indigo-500 shadow-md shadow-indigo-600/20 active:scale-95 transition-all">Sign Up</a>
+            </div>
+
+            <!-- Mobile View Menu Trigger -->
+            <div class="md:hidden">
+                <button class="text-slate-400 hover:text-white p-2 text-2xl" aria-label="Toggle Menu">☰</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <main class="relative min-h-screen flex items-center justify-center text-center px-4 md:px-6 pt-16">
+        <div class="z-10 w-full max-w-5xl mx-auto">
+            
+            <!-- H1 MIDDLE - HILARIOUS PRO STYLE -->
+            <h1 class="hero-title text-3xl sm:text-6xl md:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[0.80] mb-6 tracking-tighter">
+                One Journey.<br class="hidden sm:inline"> 
+            </t>One     Guide. </t>  <span class="text-gradient">One Nepal.</span>
+            </h1>
+
+            <!-- Subtext -->
+            <p class="text-base sm:text-xl text-slate-400 mb-10 max-w-2xl mx-auto font-normal leading-relaxed">
+                <i>Every journey should create memories,not confusion.</i> <span class="text-slate-200 font-semibold">Let MyGuid be your compass.</span> 
+            </p>
+
+            <!-- EXTRAORDINARY BUTTON & API STATUS CONTAINER -->
+            <div class="flex flex-col items-center justify-center gap-6">
+                <button id="cta-button" class="btn-extraordinary group tracking-wider text-sm">
+                    <span class="relative z-20">GO EXPLORE</span>
+                    <div class="btn-glow"></div>
+                </button>
+                
+                <!-- API Connection Visuals -->
+                <div id="api-indicator" class="flex items-center gap-2 opacity-0 transition-opacity duration-500 bg-slate-900/60 backdrop-blur px-3 py-1.5 rounded-full border border-slate-800/80 text-xs font-mono">
+                    <span class="relative flex h-2 w-2">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-current opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2 w-2 bg-current"></span>
+                    </span>
+                    <span id="api-status-text" class="text-slate-400">Connecting...</span>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Link to external script -->
+    <script src="injavascript.js"></script>
+</body>
+</html>

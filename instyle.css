@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap');
+
+:root {
+    --primary: #6366f1;
+    --secondary: #a855f7;
+    --accent: #fb7185;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #020617;
+    /* Composite deep space backdrop with your abstract node mesh graphic */
+    background-image: 
+        radial-gradient(circle at top right, rgba(99, 102, 241, 0.15), transparent),
+        radial-gradient(circle at bottom left, rgba(244, 63, 94, 0.08), transparent),
+        linear-gradient(rgba(2, 6, 23, 0.85), rgba(2, 6, 23, 0.92)), 
+        url('https://images.unsplash.com/photo-1639762681485-074b7f938ba0?q=80&w=2232&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* H1 TAG STYLING - TIGHT & CENTER */
+.hero-title {
+    padding: 0;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.text-gradient {
+    background: linear-gradient(90deg, var(--primary), var(--secondary), var(--accent));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    display: inline-block;
+}
+
+/* EXTRAORDINARY BUTTON - GLOW & SCALE */
+.btn-extraordinary {
+    position: relative;
+    padding: 1rem 3rem;
+    background: #ffffff;
+    color: #020617;
+    font-weight: 800;
+    border-radius: 9999px;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    overflow: hidden;
+    z-index: 1;
+}
+
+.btn-extraordinary:hover {
+    transform: scale(1.08) translateY(-3px);
+    color: #ffffff;
+    box-shadow: 0 20px 40px -12px rgba(99, 102, 241, 0.5);
+}
+
+.btn-glow {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    background: linear-gradient(90deg, var(--primary), var(--secondary));
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    transition: width 0.5s ease, height 0.5s ease;
+    z-index: -1;
+}
+
+.btn-extraordinary:hover .btn-glow {
+    width: 350px;
+    height: 350px;
+}
+
+/* Smooth Nav Scroll Appearance */
+.nav-scrolled {
+    background: rgba(2, 6, 23, 0.75) !important;
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    height: 70px !important;
+}
